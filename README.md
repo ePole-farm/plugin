@@ -62,6 +62,12 @@ danych prowadzone przez Ploryn. Eksploracja tekstów i danych jest zastrzeżona
 ([regulamin §13](https://ploryn.pl/regulamin#bazy-danych)): plugin służy do odpowiadania
 na Twoje pytania, nie do kopiowania baz.
 
+## Licencja
+
+Pliki tego pluginu (skille, konfiguracja) są na licencji MIT — zob. `LICENSE`.
+Licencja nie obejmuje serwera Ploryn ani jego danych: korzystanie z nich reguluje
+[regulamin](https://ploryn.pl/regulamin).
+
 ## Pomoc
 
 Masz problem albo pomysł? https://ploryn.pl/kontakt
