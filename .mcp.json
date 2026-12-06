@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ploryn": {
+      "type": "http",
+      "url": "https://mcp.ploryn.pl/mcp"
+    }
+  }
+}

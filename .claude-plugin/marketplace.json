@@ -1,0 +1,17 @@
+{
+  "name": "ploryn",
+  "owner": {
+    "name": "Ploryn",
+    "url": "https://ploryn.pl"
+  },
+  "metadata": {
+    "description": "Pluginy Ploryn dla Claude"
+  },
+  "plugins": [
+    {
+      "name": "ploryn",
+      "source": "./",
+      "description": "Ceny skupu zbóż oraz Twoje gospodarstwo w Ploryn: pola, zabiegi, zbiory, obserwacje, gleba, magazyn i pogoda."
+    }
+  ]
+}
