@@ -5,6 +5,9 @@ description: "Pogoda przy polach rolnika z najbliższych stacji IMGW: czy można
 
 # Pogoda do oprysku
 
+Narzędzia pochodzą z serwera MCP `ploryn`; w Claude Code nazywają się
+`mcp__plugin_ploryn_ploryn__<nazwa>` (np. `mcp__plugin_ploryn_ploryn__list_lands`).
+
 ## Teraz — `get_weather_now`
 
 Zwraca pomiary z najbliższych stacji IMGW (z nazwą stacji, odległością i wiekiem

@@ -5,6 +5,9 @@ description: "Nawożenie i gleba w Ploryn: wyniki badań gleby (pH, P, K, Mg, Nm
 
 # Nawożenie i gleba
 
+Narzędzia pochodzą z serwera MCP `ploryn`; w Claude Code nazywają się
+`mcp__plugin_ploryn_ploryn__<nazwa>` (np. `mcp__plugin_ploryn_ploryn__list_lands`).
+
 Tylko odczyt i doradztwo. Zapis nawożenia → skill `zapis-zabiegu`.
 
 ## Które narzędzie

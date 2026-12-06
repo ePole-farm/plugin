@@ -19,8 +19,7 @@ z pola czy ważenie przyczepy — bez otwierania aplikacji.
 | **pomoc-ploryn** | „Jak zaimportować działki z eWniosku?”, „Gdzie jest ewidencja zabiegów?” |
 | **start** (`/ploryn:start`) | Sprawdzenie połączenia i krótkie podsumowanie gospodarstwa |
 
-Ceny skupu działają bez konta. Dane gospodarstwa wymagają konta w Ploryn — rejestracja
-jest darmowa: https://app.ploryn.pl/register
+Plugin wymaga konta w Ploryn — rejestracja jest darmowa: https://app.ploryn.pl/register
 
 ## Instalacja w Claude Code
 

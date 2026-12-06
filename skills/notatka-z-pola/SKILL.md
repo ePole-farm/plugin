@@ -5,6 +5,12 @@ description: "Zapisuje w Ploryn notatkę z pola (obserwację z lustracji: szkodn
 
 # Notatka z pola i ważenie zbioru
 
+Narzędzia pochodzą z serwera MCP `ploryn`; w Claude Code nazywają się
+`mcp__plugin_ploryn_ploryn__<nazwa>` (np. `mcp__plugin_ploryn_ploryn__list_lands`).
+
+**Link do rekordu:** odpowiedź narzędzia zawiera `path` (np. `/orgs/…/procedures/…`).
+Podawaj go zawsze jako pełny adres: `https://app.ploryn.pl` + `path`.
+
 Rolnik często mówi z pola, krótko. Twoim zadaniem jest ułożyć z tego poprawny zapis
 i potwierdzić go jednym zdaniem.
 

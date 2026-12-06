@@ -5,6 +5,9 @@ description: "Odpowiada na pytania o gospodarstwo w Ploryn: struktura upraw i he
 
 # Przegląd gospodarstwa
 
+Narzędzia pochodzą z serwera MCP `ploryn`; w Claude Code nazywają się
+`mcp__plugin_ploryn_ploryn__<nazwa>` (np. `mcp__plugin_ploryn_ploryn__list_lands`).
+
 Tylko odczyt — ten skill niczego nie zapisuje.
 
 ## Pojęcia

@@ -5,6 +5,12 @@ description: "Zapisuje zabieg w Ploryn z rozmowy — oprysk, nawożenie, siew, u
 
 # Zapis zabiegu
 
+Narzędzia pochodzą z serwera MCP `ploryn`; w Claude Code nazywają się
+`mcp__plugin_ploryn_ploryn__<nazwa>` (np. `mcp__plugin_ploryn_ploryn__list_lands`).
+
+**Link do rekordu:** odpowiedź narzędzia zawiera `path` (np. `/orgs/…/procedures/…`).
+Podawaj go zawsze jako pełny adres: `https://app.ploryn.pl` + `path`.
+
 Zabieg ze środkiem ochrony roślin to **ustawowa ewidencja** rolnika (rozporządzenie
 wykonawcze UE 2023/564, art. 67 rozporządzenia 1107/2009). Zapis musi być
 kompletny i zgodny z tym, co rolnik powiedział — nigdy nie zgaduj.
@@ -30,7 +36,7 @@ kompletny i zgodny z tym, co rolnik powiedział — nigdy nie zgaduj.
 6. **Potwierdzenie.** Pokaż krótko: pola (z hektarami), rodzaj, datę, każdy środek
    z dawką, ciecz roboczą, czy to plan czy wykonanie. Zapisz dopiero po „tak”.
    Jeśli rolnik od razu podał wszystko — możesz zapisać bez dopytywania.
-7. **Zapis.** `create_procedure`. Podaj rolnikowi link z odpowiedzi, żeby mógł sprawdzić
+7. **Zapis.** `create_procedure`. Podaj rolnikowi pełny link do zabiegu, żeby mógł sprawdzić
    zabieg w aplikacji.
 
 ## Oznaczenie planu jako wykonanego

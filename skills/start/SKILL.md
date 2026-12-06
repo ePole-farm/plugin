@@ -5,6 +5,9 @@ description: "Pierwsze uruchomienie pluginu Ploryn: sprawdza połączenie z kont
 
 # Start z Ploryn
 
+Narzędzia pochodzą z serwera MCP `ploryn`; w Claude Code nazywają się
+`mcp__plugin_ploryn_ploryn__<nazwa>` (np. `mcp__plugin_ploryn_ploryn__list_lands`).
+
 Ploryn to darmowa aplikacja do prowadzenia gospodarstwa rolnego (https://ploryn.pl).
 Ten plugin łączy Claude z serwerem MCP Ploryn. Rozmawiaj z użytkownikiem **po polsku**,
 prostym językiem rolnika, bez żargonu informatycznego.
@@ -17,7 +20,7 @@ prostym językiem rolnika, bez żargonu informatycznego.
      przeglądarka; użytkownik loguje się na swoje konto, wybiera gospodarstwo
      (organizację) i zatwierdza „Dostęp asystenta AI”. Kto nie ma konta, zakłada je
      za darmo na https://app.ploryn.pl/register.
-   - Bez logowania działają tylko publiczne ceny skupu zbóż.
+   - Bez logowania nie działa żadne narzędzie — także ceny skupu.
 2. Wywołaj `list_organizations` i powiedz, które gospodarstwo jest podłączone.
    Połączenie widzi **tylko to jedno** gospodarstwo; żeby pracować na innym, trzeba
    zalogować się ponownie i wybrać je na ekranie zgody.

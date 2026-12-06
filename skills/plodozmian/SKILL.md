@@ -5,6 +5,9 @@ description: "Płodozmian w Ploryn: co posiać w następnym sezonie na każdym p
 
 # Płodozmian
 
+Narzędzia pochodzą z serwera MCP `ploryn`; w Claude Code nazywają się
+`mcp__plugin_ploryn_ploryn__<nazwa>` (np. `mcp__plugin_ploryn_ploryn__list_lands`).
+
 Tylko odczyt i doradztwo.
 
 ## Kroki

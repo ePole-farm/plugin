@@ -5,7 +5,14 @@ description: "Ceny skupu zbóż i rzepaku w Polsce z bazy Ploryn: aktualne ceny,
 
 # Ceny skupu zbóż
 
-Dane o cenach są publiczne — działają także bez logowania. Odpowiadaj po polsku.
+Narzędzia pochodzą z serwera MCP `ploryn`; w Claude Code nazywają się
+`mcp__plugin_ploryn_ploryn__<nazwa>` (np. `mcp__plugin_ploryn_ploryn__list_lands`).
+
+**Link do rekordu:** odpowiedź narzędzia zawiera `path` (np. `/orgs/…/procedures/…`).
+Podawaj go zawsze jako pełny adres: `https://app.ploryn.pl` + `path`.
+
+Ceny skupu to dane rynkowe, nie dane gospodarstwa — ale serwer wymaga zalogowania
+(darmowe konto Ploryn). Odpowiadaj po polsku.
 
 ## Które narzędzie
 

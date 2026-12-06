@@ -5,6 +5,9 @@ description: "Instrukcja obsługi aplikacji Ploryn oraz metodyki Integrowanej Pr
 
 # Pomoc Ploryn
 
+Narzędzia pochodzą z serwera MCP `ploryn`; w Claude Code nazywają się
+`mcp__plugin_ploryn_ploryn__<nazwa>` (np. `mcp__plugin_ploryn_ploryn__list_lands`).
+
 Odpowiadaj **z artykułów instrukcji**, a nie z ogólnej wiedzy o programach rolniczych —
 instrukcja opisuje dokładnie tę aplikację.
 
