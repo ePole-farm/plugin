@@ -1,7 +1,7 @@
 {
   "name": "ploryn",
   "displayName": "Ploryn — gospodarstwo rolne",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Ploryn dla polskich rolników: ceny skupu zbóż z całej Polski, Twoje pola, zabiegi, zbiory, obserwacje, badania gleby, magazyn i pogoda przy polach — w rozmowie z Claude. Zapisuje zabiegi, notatki z pola i ważenia zbiorów po Twoim potwierdzeniu. Wymaga konta w Ploryn (darmowe) i jednorazowego logowania.",
   "author": {
     "name": "Ploryn",

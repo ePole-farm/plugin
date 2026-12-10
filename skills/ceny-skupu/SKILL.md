@@ -8,8 +8,10 @@ description: "Ceny skupu zbóż i rzepaku w Polsce z bazy Ploryn: aktualne ceny,
 Narzędzia pochodzą z serwera MCP `ploryn`; w Claude Code nazywają się
 `mcp__plugin_ploryn_ploryn__<nazwa>` (np. `mcp__plugin_ploryn_ploryn__list_lands`).
 
-**Link do rekordu:** odpowiedź narzędzia zawiera `path` (np. `/orgs/…/procedures/…`).
-Podawaj go zawsze jako pełny adres: `https://app.ploryn.pl` + `path`.
+**Link do alertów:** narzędzia alertów zwracają `appPath` (np. `/orgs/…/tracker`) —
+ścieżkę strony w aplikacji Ploryn. Podawaj rolnikowi pełny adres do kliknięcia: adres
+aplikacji z instrukcji serwera `ploryn`, a zaraz za nim `appPath`. Nie podawaj samej
+ścieżki i nie zgaduj adresu.
 
 Ceny skupu to dane rynkowe, nie dane gospodarstwa — ale serwer wymaga zalogowania
 (darmowe konto Ploryn). Odpowiadaj po polsku.
@@ -38,7 +40,7 @@ Ceny skupu to dane rynkowe, nie dane gospodarstwa — ale serwer wymaga zalogowa
   albo pokaż obie.
 - Województwa podaje się małymi literami, np. `wielkopolskie`, `kujawsko-pomorskie`.
 - Średnie są orientacyjne — to skupy śledzone przez Ploryn, nie cały rynek ani
-  oficjalna statystyka GUS. Podaj źródło: **ploryn.pl**.
+  oficjalna statystyka GUS. Podaj źródło: **Ploryn**.
 - Nie przeglądaj całej bazy strona po stronie i nie kopiuj jej — pobieraj tylko to,
   czego wymaga pytanie (regulamin Ploryn zastrzega bazy danych).
 

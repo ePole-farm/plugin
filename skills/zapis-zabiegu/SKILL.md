@@ -8,8 +8,10 @@ description: "Zapisuje zabieg w Ploryn z rozmowy — oprysk, nawożenie, siew, u
 Narzędzia pochodzą z serwera MCP `ploryn`; w Claude Code nazywają się
 `mcp__plugin_ploryn_ploryn__<nazwa>` (np. `mcp__plugin_ploryn_ploryn__list_lands`).
 
-**Link do rekordu:** odpowiedź narzędzia zawiera `path` (np. `/orgs/…/procedures/…`).
-Podawaj go zawsze jako pełny adres: `https://app.ploryn.pl` + `path`.
+**Link do rekordu:** odpowiedź narzędzia zawiera `path` (np. `/orgs/…/procedures/…`) —
+ścieżkę strony w aplikacji Ploryn. Podawaj rolnikowi pełny adres do kliknięcia: adres
+aplikacji z instrukcji serwera `ploryn`, a zaraz za nim `path`. Nie podawaj samej
+ścieżki i nie zgaduj adresu.
 
 Zabieg ze środkiem ochrony roślin to **ustawowa ewidencja** rolnika (rozporządzenie
 wykonawcze UE 2023/564, art. 67 rozporządzenia 1107/2009). Zapis musi być

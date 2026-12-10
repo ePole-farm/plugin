@@ -8,8 +8,10 @@ description: "Zapisuje w Ploryn notatkę z pola (obserwację z lustracji: szkodn
 Narzędzia pochodzą z serwera MCP `ploryn`; w Claude Code nazywają się
 `mcp__plugin_ploryn_ploryn__<nazwa>` (np. `mcp__plugin_ploryn_ploryn__list_lands`).
 
-**Link do rekordu:** odpowiedź narzędzia zawiera `path` (np. `/orgs/…/procedures/…`).
-Podawaj go zawsze jako pełny adres: `https://app.ploryn.pl` + `path`.
+**Link do rekordu:** odpowiedź narzędzia zawiera `path` (np. `/orgs/…/procedures/…`) —
+ścieżkę strony w aplikacji Ploryn. Podawaj rolnikowi pełny adres do kliknięcia: adres
+aplikacji z instrukcji serwera `ploryn`, a zaraz za nim `path`. Nie podawaj samej
+ścieżki i nie zgaduj adresu.
 
 Rolnik często mówi z pola, krótko. Twoim zadaniem jest ułożyć z tego poprawny zapis
 i potwierdzić go jednym zdaniem.

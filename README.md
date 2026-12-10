@@ -17,20 +17,28 @@ z pola czy ważenie przyczepy — bez otwierania aplikacji.
 | **plodozmian** | „Co posiać w przyszłym roku po rzepaku?” |
 | **pogoda-do-oprysku** | „Czy mogę teraz pryskać?”, „Ile napadało w ostatnim miesiącu?” |
 | **pomoc-ploryn** | „Jak zaimportować działki z eWniosku?”, „Gdzie jest ewidencja zabiegów?” |
-| **start** (`/ploryn:start`) | Sprawdzenie połączenia i krótkie podsumowanie gospodarstwa |
+| **start** | „Zacznijmy z Ploryn” — sprawdzenie połączenia i krótkie podsumowanie gospodarstwa |
 
-Plugin wymaga konta w Ploryn — rejestracja jest darmowa: https://app.ploryn.pl/register
+## Zanim zaczniesz
 
-## Instalacja w Claude Code
+1. Potrzebujesz konta w Ploryn. Rejestracja jest darmowa:
+   [załóż konto](https://app.ploryn.pl/register).
+2. Przy pierwszym użyciu Claude poprosi o połączenie z Ploryn. W przeglądarce zaloguj
+   się na swoje konto, wybierz gospodarstwo i zatwierdź „Dostęp asystenta AI”.
+3. Napisz „Zacznijmy z Ploryn”, żeby sprawdzić połączenie.
 
-```text
-/plugin marketplace add ePole-farm/plugin
-/plugin install ploryn@ploryn
-```
+Bez logowania nie działa żadna funkcja pluginu — także ceny skupu.
 
-Następnie zaloguj się do Ploryn: `/mcp` → **ploryn** → **Authenticate**. W przeglądarce
-zaloguj się na swoje konto, wybierz gospodarstwo i zatwierdź „Dostęp asystenta AI”.
-Na koniec wpisz `/ploryn:start`, żeby sprawdzić połączenie.
+## Co plugin robi, a czego nie
+
+- Plugin to dziewięć skilli (instrukcji dla Claude) i jedno połączenie ze zdalnym
+  serwerem Ploryn: [mcp.ploryn.pl](https://mcp.ploryn.pl/mcp). Nic więcej w nim nie ma.
+- Plugin nie uruchamia żadnego programu na Twoim komputerze, niczego na nim nie
+  zapisuje i nie czyta Twoich plików.
+- Do serwera Ploryn trafia tylko to, czego wymaga Twoje pytanie albo polecenie: np.
+  nazwa uprawy, wskazane pole, treść notatki lub zabiegu, który każesz zapisać.
+  Z serwera wracają dane Twojego gospodarstwa oraz ceny skupu i katalogi Ploryn.
+- Logujesz się w przeglądarce, na stronie Ploryn. Plugin nie poznaje Twojego hasła.
 
 ## Bezpieczeństwo i prywatność
 
@@ -43,10 +51,9 @@ Na koniec wpisz `/ploryn:start`, żeby sprawdzić połączenie.
 - **Claude niczego nie usuwa** z Twoich danych gospodarstwa. Zmiany i usuwanie
   zabiegów robisz w aplikacji. Jedyne, co Claude może usunąć na Twoją prośbę, to alert
   cenowy.
-- **Odłączenie:** w Ploryn otwórz swój profil → „Połączone aplikacje” i odłącz Claude
-  albo w Claude Code wyloguj serwer w `/mcp`.
-- Polityka prywatności: https://ploryn.pl/polityka-prywatnosci
-- Regulamin: https://ploryn.pl/regulamin
+- **Odłączenie:** w Ploryn otwórz swój profil → „Połączone aplikacje” i odłącz Claude.
+- [Polityka prywatności](https://ploryn.pl/polityka-prywatnosci)
+- [Regulamin](https://ploryn.pl/regulamin)
 
 ## Ewidencja zabiegów ochrony roślin
 
@@ -64,18 +71,9 @@ na Twoje pytania, nie do kopiowania baz.
 
 ## Licencja
 
-Pliki tego pluginu (skille, konfiguracja) są na licencji MIT — zob. `LICENSE`.
-Licencja nie obejmuje serwera Ploryn ani jego danych: korzystanie z nich reguluje
-[regulamin](https://ploryn.pl/regulamin).
+Pliki tego pluginu są na licencji MIT. Licencja nie obejmuje serwera Ploryn ani jego
+danych: korzystanie z nich reguluje [regulamin](https://ploryn.pl/regulamin).
 
 ## Pomoc
 
-Masz problem albo pomysł? https://ploryn.pl/kontakt
-
----
-
-Dla twórców: serwer MCP działa pod adresem `https://mcp.ploryn.pl/mcp` (streamable
-HTTP, OAuth 2.1 z samorejestracją klienta). Konfiguracja jest w `.mcp.json`, skille
-w `skills/<nazwa>/SKILL.md`. Sprawdzenie przed wydaniem:
-`claude plugin validate . --strict`; przy każdym wydaniu podbij `version`
-w `.claude-plugin/plugin.json`.
+Masz problem albo pomysł? [Napisz do nas](https://ploryn.pl/kontakt).

@@ -14,17 +14,19 @@ instrukcja opisuje dokładnie tę aplikację.
 ## Instrukcja obsługi
 
 1. `list_help_articles` — lista artykułów z tytułami.
-2. `get_help_article` — treść artykułu. Odnośniki w treści zapisane jako `nazwa.md`
-   to inne artykuły; czytaj je tym samym narzędziem, gdy są potrzebne.
+2. `get_help_article` — treść artykułu. Odnośnik w treści, który zamiast adresu ma
+   nazwę pliku innego artykułu, to inny artykuł; czytaj go tym samym narzędziem,
+   gdy jest potrzebny.
 3. Artykuł podaje ścieżkę w aplikacji jako szablon, np.
    `/orgs/{orgId}/season/{seasonId}/procedures`. Uzupełnij `{orgId}` i `{seasonId}`
-   (z `list_organizations` / `get_farm_overview`) i podaj pełny link
-   `https://app.ploryn.pl/…`, żeby rolnik mógł kliknąć.
+   (z `list_organizations` / `get_farm_overview`) i podaj pełny adres do kliknięcia:
+   adres aplikacji z instrukcji serwera `ploryn`, a zaraz za nim uzupełniona ścieżka.
 4. Cytuj nazwy przycisków i zakładek dokładnie tak, jak w artykule („Dodaj zabieg”,
    „Raporty”) — rolnik szuka ich na ekranie.
 
-Jeśli żaden artykuł nie odpowiada na pytanie, powiedz to uczciwie i podaj kontakt:
-https://ploryn.pl/kontakt. W aplikacji można też zgłosić błąd przyciskiem zgłoszenia.
+Jeśli żaden artykuł nie odpowiada na pytanie, powiedz to uczciwie i podaj stronę
+kontaktową Ploryn — jej adres jest w instrukcjach serwera `ploryn`. W aplikacji można
+też zgłosić błąd przyciskiem zgłoszenia.
 
 ## Integrowana Produkcja Roślin
 
